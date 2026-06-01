@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Lê Đình Việt | IT UET</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-panel">
+      <div class="brand-block">
+        <span class="brand-mark">LV</span>
+        <div>
+          <p class="eyebrow">Digital Portfolio</p>
+          <h1>Lê Đình Việt</h1>
+          <p>Sinh viên năm nhất Công nghệ Thông tin, UET - VNU</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <button id="themeToggle" class="icon-button" aria-label="Chuyển chế độ sáng/tối">☀️ / 🌙</button>
+      </div>
+      <nav class="tab-nav" role="tablist" aria-label="Chuyển tab nội dung">
+        <button class="tab-button active" data-tab="intro" role="tab" aria-selected="true">Giới thiệu</button>
+        <button class="tab-button" data-tab="journey" role="tab">Dự án</button>
+        <button class="tab-button" data-tab="summary" role="tab">Tổng kết</button>
+      </nav>
+    </header>
+
+    <main class="content-area">
+      <section class="panel active" id="intro" role="tabpanel">
+        <div class="intro-grid glass-card">
+          <div class="profile-card">
+            <img src="assets/images/avatar.jpg" alt="Ảnh đại diện Lê Đình Việt" class="avatar" />
+            <div class="profile-info">
+              <h2>Lê Đình Việt</h2>
+              <p class="subtitle">Sinh viên năm nhất Công nghệ Thông tin</p>
+              <p>Đại học Công nghệ - ĐHQGHN (UET - VNU)</p>
+              <p>GPA hiện tại: 3.71 / 4.0</p>
+              <div class="tags">
+                <span>Game Development</span>
+                <span>VR/AR</span>
+                <span>AI Prompt Engineering</span>
+                <span>Thiết kế Infographic</span>
+                <span>Python / Java</span>
+              </div>
+              <div class="contact-list">
+                <p><strong>Email:</strong> vietvvv2007@gmail.com</p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/25020425-cell" target="_blank" rel="noreferrer">25020425-cell</a></p>
+                <p><strong>Facebook:</strong> <a href="https://www.facebook.com/demnayanhtrangthatdep/" target="_blank" rel="noreferrer">demnayanhtrangthatdep</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="about-card">
+            <h3>Mục tiêu học tập sau môn học</h3>
+            <div class="detail-block">
+              <h4>1. Prompt Engineering</h4>
+              <p>Áp dụng Role Prompting, Chain-of-Thought, Few-shot learning vào mọi tác vụ học tập; biến AI thành gia sư cá nhân thay vì công cụ trả lời đơn giản.</p>
+            </div>
+            <div class="detail-block">
+              <h4>2. Đánh giá nguồn thông tin</h4>
+              <p>Sử dụng thành thạo các toán tử tìm kiếm (site:, filetype:pdf, "...", *) và phân biệt nguồn học thuật uy tín như Nature, MIT Press với nguồn không qua bình duyệt.</p>
+            </div>
+            <div class="detail-block">
+              <h4>3. Công cụ hợp tác trực tuyến</h4>
+              <p>Làm chủ Trello, Discord và Google Workspace để quản lý dự án, phân quyền và theo dõi phiên bản tài liệu.</p>
+            </div>
+            <div class="detail-block">
+              <h4>4. Sản phẩm sáng tạo kết hợp AI</h4>
+              <p>Tạo infographic và bài viết chất lượng, giữ tỷ lệ chất xám cá nhân >60% và phát hiện sửa lỗi hallucination của AI.</p>
+            </div>
+            <div class="detail-block">
+              <h4>5. Nguyên tắc đạo đức AI cá nhân</h4>
+              <p>Áp dụng 7 nguyên tắc: AI là Trợ lý, Hiểu mới dùng, Kiểm chứng chéo, Bảo mật, Minh bạch, Tư duy cốt lõi, Cá nhân hóa việc học.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="journey" role="tabpanel" hidden>
+        <div class="journey-layout">
+          <aside class="journey-sidebar glass-card">
+            <h3>Danh sách dự án</h3>
+            <p>Chọn một bài tập để xem tóm tắt quá trình và nội dung chuyên sâu.</p>
+            <ul class="task-list">
+              <li><button class="task-button active" data-task="task1">Bài 1: Máy tính và ngoại vi</button></li>
+              <li><button class="task-button" data-task="task2">Bài 2: Khai thác dữ liệu</button></li>
+              <li><button class="task-button" data-task="task3">Bài 3: Tổng quan AI</button></li>
+              <li><button class="task-button" data-task="task4">Bài 4: Giao tiếp & hợp tác</button></li>
+              <li><button class="task-button" data-task="task5">Bài 5: Sáng tạo nội dung</button></li>
+              <li><button class="task-button" data-task="task6">Bài 6: An toàn & liêm chính</button></li>
+            </ul>
+          </aside>
+
+          <div class="task-detail glass-card">
+            <article class="task-panel active" id="task1">
+              <h3>Bài 1 — Máy tính và các thiết bị ngoại vi</h3>
+              <p class="summary">Mục tiêu là thực hành quản lý tệp tin và thư mục trên Windows: tạo, đổi tên, sao chép, di chuyển, xóa tạm thời, xóa vĩnh viễn và khôi phục từ thùng rác. Tôi đã tạo thư mục <strong>ThucHanh_MaiVanThuan</strong>, soạn tệp <strong>GhiChu.txt</strong> và đổi tên thành <strong>GhiChuQuanTrong.txt</strong>.</p>
+              <h4>Phân tích chuyên sâu</h4>
+              <p>Sử dụng File Explorer giúp tôi kiểm chứng từng thao tác: Copy/Paste để nhân bản dữ liệu an toàn, Cut/Paste để tái cấu trúc thư mục, xóa vào Recycle Bin để khôi phục khi cần và xóa vĩnh viễn bằng Shift + Delete khi xác định không còn sử dụng. Quy trình này củng cố kỹ năng bảo toàn dữ liệu quan trọng trong môi trường học tập.</p>
+              <p class="attachment"><strong>Sản phẩm đính kèm:</strong> <button class="view-report" data-file="files/baocao1.pdf">Xem báo cáo</button> <a class="download-link" href="files/baocao1.pdf" download>Tải PDF</a></p>
+            </article>
+
+            <article class="task-panel" id="task2" hidden>
+              <h3>Bài 2 — Khai thác dữ liệu và thông tin</h3>
+              <p class="summary">Mục tiêu là tìm kiếm, tổng hợp và đánh giá độ tin cậy các nguồn học thuật về "Ứng dụng Đại số tuyến tính trong Học máy và Python". Tôi sử dụng site:, filetype:pdf, dấu ngoặc kép và ký tự * để thu thập 12 nguồn từ Google Scholar, IEEE Xplore và ScienceDirect.</p>
+              <h4>Phân tích chuyên sâu</h4>
+              <p>Các toán tử tìm kiếm nâng cao giúp tôi lọc ra sách, bài báo và tài liệu kỹ thuật có chất lượng. Việc đánh giá dựa trên uy tín tác giả, nhà xuất bản, số trích dẫn (>60.000) và năm xuất bản giúp phân biệt nguồn học thuật chuẩn với tài liệu phổ thông.</p>
+              <p class="attachment"><strong>Sản phẩm đính kèm:</strong> <button class="view-report" data-file="files/baocao2.pdf">Xem báo cáo</button> <a class="download-link" href="files/baocao2.pdf" download>Tải PDF</a></p>
+            </article>
+
+            <article class="task-panel" id="task3" hidden>
+              <h3>Bài 3 — Tổng quan về trí tuệ nhân tạo</h3>
+              <p class="summary">Mục tiêu là phát triển kỹ năng Prompt Engineering qua so sánh Prompt Cơ bản và Prompt Nâng cao trên Google Gemini. Tôi thực nghiệm ba tác vụ: tóm tắt tài liệu, giải thích rối lượng tử và tạo câu hỏi ôn tập môn Lịch sử Đảng.</p>
+              <h4>Phân tích chuyên sâu</h4>
+              <p>Prompt Cơ bản chỉ là một câu lệnh ngắn, còn Prompt Nâng cao dùng Role Prompting, Chain-of-Thought, Few-shot và Structured Output để tạo ra đầu ra chính xác hơn. Kết quả cho thấy Prompt Nâng cao vượt trội, giúp tiết kiệm 90% thời gian xử lý thông tin và giảm sai sót AI.</p>
+              <p class="attachment"><strong>Sản phẩm đính kèm:</strong> <button class="view-report" data-file="files/baocao3.pdf">Xem báo cáo</button> <a class="download-link" href="files/baocao3.pdf" download>Tải PDF</a></p>
+            </article>
+
+            <article class="task-panel" id="task4" hidden>
+              <h3>Bài 4 — Giao tiếp và hợp tác trong môi trường số</h3>
+              <p class="summary">Mục tiêu là thiết lập hệ sinh thái công cụ hợp tác trực tuyến cho dự án nhóm "Hệ thống Đấu giá trực tuyến". Với vai trò trưởng nhóm kỹ thuật, tôi dùng Trello, Discord và Google Drive để điều phối toàn bộ quy trình.</p>
+              <h4>Phân tích chuyên sâu</h4>
+              <p>Trello quản lý checklist, deadline và nhãn; Discord phân kênh #general, #technical, #github-alerts; Google Drive dùng cấu trúc 3 cấp và quy tắc tên file [Mã]_[Tên]_[Ngày]_[Phiên_bản]. Tôi còn tích hợp webhook Trello → Discord và tổ chức họp Daily Stand-up 5 phút mỗi tối, hỗ trợ nhóm hơn 15 lượt/tuần.</p>
+              <p class="attachment"><strong>Sản phẩm đính kèm:</strong> <button class="view-report" data-file="files/baocao4.pdf">Xem báo cáo</button> <a class="download-link" href="files/baocao4.pdf" download>Tải PDF</a></p>
+            </article>
+
+            <article class="task-panel" id="task5" hidden>
+              <h3>Bài 5 — Sáng tạo nội dung số</h3>
+              <p class="summary">Mục tiêu là tạo infographic và bài viết "Cẩm nang sinh tồn cho tân sinh viên IT" bằng cách phối hợp ChatGPT, DALL-E 3 và Canva. Tôi dùng GPT-4o để xây dựng dàn ý, DALL-E 3 tạo hero image cyberpunk và Canva Magic Design thiết kế layout.</p>
+              <h4>Phân tích chuyên sâu</h4>
+              <p>Quá trình sáng tạo đòi hỏi giữ cấu trúc AI đề xuất nhưng chỉnh sửa giọng văn thủ công. Tôi loại bỏ code Java vô nghĩa do hallucination, tự gõ lại đoạn code chuẩn và điều chỉnh bố cục, font Fira Code để sản phẩm vừa chuyên nghiệp vừa thực tế.</p>
+              <p class="attachment"><strong>Sản phẩm đính kèm:</strong> <button class="view-report" data-file="files/baocao5.pdf">Xem báo cáo</button> <a class="download-link" href="files/baocao5.pdf" download>Tải PDF</a></p>
+            </article>
+
+            <article class="task-panel" id="task6" hidden>
+              <h3>Bài 6 — An toàn và liêm chính học thuật trong môi trường số</h3>
+              <p class="summary">Mục tiêu là phân tích chính sách sử dụng AI tại UET/VNU, lập đề cương tiểu luận với ChatGPT và xây dựng bộ nguyên tắc đạo đức cá nhân. Tôi so sánh chính sách UET với RMIT và dùng Role Prompting cho đề cương tiểu luận về tư tưởng Hồ Chí Minh và đạo đức kỹ sư IT.</p>
+              <h4>Phân tích chuyên sâu</h4>
+              <p>Tôi đánh giá, chỉnh sửa và bổ sung ví dụ thực tiễn, đồng thời trích dẫn AI minh bạch. Bộ 7 nguyên tắc cá nhân gồm AI là Trợ lý, Hiểu mới dùng, Kiểm chứng chéo, Bảo mật, Minh bạch, Tư duy cốt lõi và Cá nhân hóa việc học giúp tôi sử dụng AI có trách nhiệm.</p>
+              <p class="attachment"><strong>Sản phẩm đính kèm:</strong> <button class="view-report" data-file="files/baocao6.pdf">Xem báo cáo</button> <a class="download-link" href="files/baocao6.pdf" download>Tải PDF</a></p>
+            </article>
+            <div class="preview-panel glass-card" id="previewPanel" hidden>
+              <div class="preview-header">
+                <h4>Xem nhanh báo cáo</h4>
+                <p id="previewLabel">Chọn "Xem báo cáo" bên trên để xem nội dung PDF trong trang.</p>
+              </div>
+              <iframe id="pdfPreview" title="Xem báo cáo PDF"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="summary" role="tabpanel" hidden>
+        <div class="summary-card glass-card">
+          <h2>Tổng kết hành trình</h2>
+          <p class="lead">Quá trình hoàn thành 6 bài tập từ quản lý file đến đạo đức AI giúp tôi lột xác về tư duy số và cách sử dụng AI có trách nhiệm.</p>
+          <div class="summary-block">
+            <h4>Trải nghiệm cá nhân</h4>
+            <p>Việc không chỉ dùng AI như công cụ thụ động mà còn biết điều khiển, chỉnh sửa và tích hợp nó vào quy trình sáng tạo đã mang lại sự tự tin mới. Xây dựng bộ 7 nguyên tắc đạo đức AI giúp tôi có hành trang vững chắc để không bị "teo não kỹ năng" trong thời đại AI bùng nổ.</p>
+          </div>
+          <div class="summary-block">
+            <h4>Kiến thức và kỹ năng quan trọng</h4>
+            <ol>
+              <li>Prompt Engineering: biến AI thành gia sư thông minh, tiết kiệm 90% thời gian xử lý thông tin.</li>
+              <li>Đánh giá nguồn tin học thuật: phân biệt được nguồn uy tín (Nature, MIT Press) và nguồn không qua bình duyệt.</li>
+              <li>Tích hợp AI vào sản phẩm: kết hợp ChatGPT + DALL-E + Canva để tạo infographic chuyên nghiệp với chất xám cá nhân >60%.</li>
+              <li>Quản lý dự án nhóm: thành thạo Trello, Discord, Google Workspace; giải quyết xung đột dữ liệu và phân mảnh thông tin.</li>
+              <li>Đạo đức AI: xây dựng và cam kết tuân thủ 7 nguyên tắc sử dụng AI có trách nhiệm.</li>
+            </ol>
+          </div>
+          <div class="summary-block">
+            <h4>Điểm tâm đắc</h4>
+            <p>Kỹ thuật Chain-of-Thought trong Prompt Engineering giúp tạo bộ câu hỏi ôn tập theo thang Bloom chỉ trong vài giây, thay vì làm thủ công hàng giờ. Việc phát hiện và sửa lỗi hallucination của DALL-E 3 đã nhắc tôi rằng AI luôn cần con người kiểm chứng.</p>
+          </div>
+          <div class="summary-block">
+            <h4>Thách thức lớn nhất</h4>
+            <p>Bài tập 5 để lại ấn tượng mạnh vì DALL-E 3 tạo code vô nghĩa; tôi phải phát hiện lỗi, xóa và tự viết lại code Java chuẩn xác. Thách thức thứ hai là hợp nhất 6 bài tập thành portfolio thống nhất, vừa đẹp vừa dễ dùng.</p>
+          </div>
+          <div class="summary-block">
+            <h4>Liên hệ</h4>
+            <p><strong>Email:</strong> vietvvv2007@gmail.com</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/25020425-cell" target="_blank" rel="noreferrer">25020425-cell</a></p>
+            <p><strong>Facebook:</strong> <a href="https://www.facebook.com/demnayanhtrangthatdep/" target="_blank" rel="noreferrer">demnayanhtrangthatdep</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
